@@ -31,6 +31,22 @@ To find these files again with a different byte limit, run this from the reposit
 jq -r --argjson limit 3000000 '.models | sort_by(.compact.bytes)[] | select(.compact.bytes < $limit) | [.slug,.compact.bytes,.compact.triangles] | @tsv' garden.json
 ```
 
+## Which 3D plants fit a narrow balcony?
+
+Reserve a planting strip 1,800 mm wide and 600 mm deep. Leave 100 mm between plants, including the leaves. With a 200,000 triangle budget, 11 combinations of three different compact models fit at their original scale.
+
+The lowest triangle count comes from [boxwood](https://horrd.com/asset/universal-home-946-collection38-cc0), [flowering jasmine](https://horrd.com/asset/universal-home-960-collection38-cc0) and [bird nest fern](https://horrd.com/asset/universal-home-957-collection38-cc0). Together they need **1,604 × 475 mm** rounded up, 147,832 triangles and 15,667,748 bytes of compact GLBs. The linked pages have editable sources and more detailed meshes. Use the compact files in this repository to reproduce the numbers.
+
+Run the [offline planner](example/plan.py) with Python 3.8 or later. You only need that script and [garden.json](garden.json) in the same relative locations.
+
+```sh
+python3 example/plan.py --width-mm 1800 --depth-mm 600 --gap-mm 100 --count 3 --triangles 200000
+```
+
+It returns the total matches and the three lowest triangle counts as JSON. Pass the plant slugs to the Blender command below. The planner keeps the original orientation, lines up roots along one axis and includes any foliage extending behind them. It leaves edge clearances up to you.
+
+At 140,000 triangles no trio fits this strip. Try `--count 2 --triangles 140000` for 18 pairs, starting with boxwood and jasmine at 93,197 triangles.
+
 ## Arrange plants from the command line
 
 Run from a checkout of this repository with Blender on your PATH. Choose a new output filename.
