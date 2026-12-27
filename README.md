@@ -12,6 +12,30 @@ Choose a potted maple for a balcony, line a path with lavender or use the bamboo
 - **Compact** includes the same 20 plants as self-contained GLBs. Each file is also available under [models](models/).
 - **Detail** uses higher resolution meshes for close views. The two GLB editions have slightly different bounding boxes. Check the relevant measurements in [garden.json](garden.json).
 
+## Find free 3D plants with Game Assets MCP
+
+[Rare Works Game Assets v0.74.0](https://github.com/Rare-Works/game-assets/releases/tag/v0.74.0) includes the 20 compact Garden models. For a scene with a 40,000 triangle limit per plant, ask your agent to call `asset_search` with these arguments.
+
+```json
+{"query":"horrd","kind":"model","source":"github","max_triangles":40000}
+```
+
+| Plant | Triangles | Height in metres |
+|---|---:|---:|
+| [Climbing ivy](models/climbing-ivy.glb) | 33,799 | 1.898 |
+| [Agave](models/agave.glb) | 35,118 | 0.620 |
+| [Banana plant](models/banana-plant.glb) | 35,914 | 1.119 |
+| [Flowering jasmine](models/flowering-jasmine.glb) | 39,386 | 0.564 |
+| [Lemon tree](models/lemon-tree.glb) | 39,901 | 1.151 |
+
+For a planting bed below a one-metre windowsill, agave and flowering jasmine both fit. Together they use 74,504 triangles. If your limit is 10,000 per plant, none of these models fit. The [Horrd garden directory](https://horrd.com/models/garden/) offers editable Blender files for making your own lower-detail versions.
+
+To check the full pack from a terminal with [uv](https://docs.astral.sh/uv/), run the following command. The JSON includes each model’s triangle count, dimensions and source page.
+
+```sh
+uvx game-assets@0.74.0 search horrd --source github --kind model --json
+```
+
 ## Four free GLB plants under 3 MB each
 
 For a web scene, start with the compact files in the first column. The Horrd pages in the last column offer more detailed meshes and editable Blender sources. Sizes use decimal MB.
