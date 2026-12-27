@@ -16,7 +16,7 @@ Choose a potted maple for a balcony, line a path with lavender or use the bamboo
 
 Six compact cypress trees take **12 draw calls as clones and 2 with InstancedMesh**. Both methods submit 467,718 triangles. Six climbing ivy plants submit less than half that geometry, yet still need 69 calls with instancing because each plant has 69 mesh parts.
 
-[Run the Three.js example](example/instancing.md) to compare the same view with both methods and reuse the placement code for your scene.
+[Try the comparison in your browser](https://naurunnahansa.github.io/horrd-garden/). Choose a plant to load its compact GLB and switch rendering methods. [Read the code walkthrough](example/instancing.md) to reuse the placement code in your own scene.
 
 ## Find free 3D plants with Game Assets MCP
 

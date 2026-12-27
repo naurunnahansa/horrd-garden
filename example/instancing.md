@@ -2,6 +2,8 @@
 
 A cypress tree in the [Horrd Garden collection](https://horrd.com/models/garden/) has two mesh parts. To place six copies, create one `InstancedMesh` for each part and give both batches the same six plant placements. Each part keeps its own material and transform.
 
+[Open the live WebGL comparison](https://naurunnahansa.github.io/horrd-garden/). The table is visible without WebGL. Choose a plant to measure both methods on your device.
+
 ## Try the comparison locally
 
 From a checkout of this repository, run these commands in the folder containing `garden.json`. You need Node.js with npm, Python 3 and a browser with WebGL 2.
