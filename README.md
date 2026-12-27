@@ -12,6 +12,12 @@ Choose a potted maple for a balcony, line a path with lavender or use the bamboo
 - **Compact** includes the same 20 plants as self-contained GLBs. Each file is also available under [models](models/).
 - **Detail** uses higher resolution meshes for close views. The two GLB editions have slightly different bounding boxes. Check the relevant measurements in [garden.json](garden.json).
 
+## How to instance GLB plants in Three.js
+
+Six compact cypress trees take **12 draw calls as clones and 2 with InstancedMesh**. Both methods submit 467,718 triangles. Six climbing ivy plants submit less than half that geometry, yet still need 69 calls with instancing because each plant has 69 mesh parts.
+
+[Run the Three.js example](example/instancing.md) to compare the same view with both methods and reuse the placement code for your scene.
+
 ## Find free 3D plants with Game Assets MCP
 
 [Rare Works Game Assets v0.74.0](https://github.com/Rare-Works/game-assets/releases/tag/v0.74.0) includes the 20 compact Garden models. For a scene with a 40,000 triangle limit per plant, ask your agent to call `asset_search` with these arguments.

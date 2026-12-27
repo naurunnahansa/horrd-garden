@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Three.js plant instancing benchmark · Horrd Garden</title>
+<style>
+*{box-sizing:border-box}body{max-width:960px;margin:5vh auto;padding:0 5%;font:16px/1.5 system-ui;color:#25372c;background:#f9faf6}h1{font-size:clamp(26px,4vw,42px);line-height:1.1;margin:12px 0}a{color:#23573d}button,select{font:inherit;color:inherit;background:white;padding:6px 10px;border:1px solid #a3b4a6;border-radius:6px}button[aria-pressed=true]{background:#23573d;color:white}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}canvas{display:block;width:100%;height:auto;border-radius:12px;margin:16px 0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #cad3ca;padding:8px 0}th:first-child{text-align:left}small{letter-spacing:.1em}
+</style>
+<header><small>HORRD / GARDEN</small><a href="https://horrd.com/models/garden/">Browse plants</a></header>
+<h1>Six plants, two rendering methods</h1>
+<p>Compare one frame of ordinary clones with the same row drawn using InstancedMesh.</p>
+<nav><select id="plant" aria-label="Plant"></select><button id="clones" type="button">Clones</button><button id="batches" type="button">Instanced</button></nav>
+<p role="status" id="status">Loading the local files…</p>
+<canvas aria-label="A row of six plants"></canvas>
+<table><thead><tr><th>Method</th><th>Draw calls</th><th>Triangles</th></tr></thead><tbody></tbody></table>
+<p>One GLB is loaded for both methods. All six plants are in view. The counts exclude shadows and postprocessing.</p>
+<script type="importmap">
+{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}
+</script>
+<script type="module">
+import * as T from 'three'
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+import { instancePlant } from './plant-row.mjs'
+const get = id => document.getElementById(id)
+const select = get('plant')
+const canvas = document.querySelector('canvas')
+const status = get('status')
+const options = ['cypress', 'clipped-hedge', 'climbing-ivy', 'japanese-maple']
+const chosen = new URLSearchParams(location.search).get('plant')
+for (const slug of options) select.add(new Option(slug.replaceAll('-', ' '), slug))
+if (options.includes(chosen)) select.value = chosen
+select.onchange = () => location.search = '?plant=' + select.value
+const buttons = [get('clones'), get('batches')]
+buttons.forEach(b => b.disabled = true)
+try {
+  const renderer = new T.WebGLRenderer({canvas, antialias:true, preserveDrawingBuffer:true})
+  renderer.setSize(1200, 500, false)
+  renderer.setClearColor(0xe5ece1)
+  const {scene: plant} = await new GLTFLoader().loadAsync('../models/' + select.value + '.glb')
+  const bounds = new T.Box3().setFromObject(plant, true)
+  const size = bounds.getSize(new T.Vector3())
+  const step = size.x * 1.22
+  const poses = Array.from({length:6}, (_, i) =>
+    new T.Matrix4().makeTranslation((i - 2.5) * step, 0, 0))
+  const clones = new T.Group()
+  for (const pose of poses) {
+    const placement = new T.Group()
+    placement.applyMatrix4(pose)
+    placement.add(plant.clone())
+    clones.add(placement)
+  }
+  const batches = instancePlant(plant, poses)
+  const scene = new T.Scene()
+  const key = new T.DirectionalLight(0xfff6dd, 2.5)
+  key.position.set(3, 5, 4)
+  scene.add(key, new T.HemisphereLight(0xffffff, 0xaaa891, 1.8))
+  const center = bounds.getCenter(new T.Vector3())
+  const radius = Math.max((size.x + 5 * step) / 2.4, size.y + size.z * 0.2) * 0.57
+  const camera = new T.OrthographicCamera(-2.4*radius, 2.4*radius, radius, -radius, 0.01, 100)
+  camera.position.copy(center).add(new T.Vector3(0, 2, 20))
+  camera.lookAt(center)
+  function draw(i) {
+    scene.remove(clones, batches)
+    scene.add([clones, batches][i])
+    renderer.render(scene, camera)
+    buttons.forEach((b, j) => b.setAttribute('aria-pressed', String(i === j)))
+    const {calls, triangles} = renderer.info.render
+    return [calls, triangles]
+  }
+  for (const [i, button] of buttons.entries()) {
+    const row = document.querySelector('tbody').insertRow()
+    const label = document.createElement('th')
+    label.scope = 'row'
+    label.textContent = button.textContent
+    row.append(label)
+    for (const n of draw(i)) row.insertCell().textContent = n.toLocaleString('en-US')
+    button.onclick = () => draw(i)
+    button.disabled = false
+  }
+  status.textContent = 'Three.js r' + T.REVISION + ' · Compact edition · 1,200 × 500 pixels'
+} catch (e) {
+  status.textContent = 'Could not run the comparison. Check WebGL 2, the local server and the Three.js installation.'
+  console.error(e)
+}
+</script>
+</html>
