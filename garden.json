@@ -1,0 +1,1387 @@
+{
+  "name": "Horrd Garden",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "home": "https://horrd.com/models/garden/",
+  "catalogRevision": "349d8cae1a7c7ca09a4ab8ca28774162caaae6a23264154d69bba857f9928c80",
+  "creator": "Horrd, Universal Home project. AI-assisted concepts, modeling and rendering in Blender.",
+  "measurements": "Bounding boxes in millimetres, measured after Blender import. Each minMm and maxMm is [X, Y, Z] in Blender, Z up. GLB units are metres, Y up. GLB [x,y,z] = Blender [x,z,-y]. Keep the original scale and place the root at ground level. Some roots extend slightly below zero.",
+  "editions": {
+    "compact": "Reduced mesh from game.glb in the public source ZIP. Opaque textures use high-quality JPEG at original resolution where smaller. Masked textures retain the original PNG.",
+    "detail": "Original high resolution GLB. Both editions correct invalid zero-length tangent vectors where needed. File hashes and counts are specific to the edition."
+  },
+  "blenderCatalogs": {
+    "Patio trees": "d2b9f8d3-a6f8-584d-9c02-bda31909636a",
+    "Trees and screens": "159d8d28-e361-5f2b-bdaf-35387a3098d5",
+    "Flowers and climbers": "55442533-9080-59da-89db-85feb2e9018b",
+    "Foliage and grasses": "0352404f-cc85-52e4-b156-d4eba0a632c5"
+  },
+  "models": [
+    {
+      "id": "universal-home-941-collection38-cc0",
+      "name": "Japanese maple",
+      "slug": "japanese-maple",
+      "category": "Patio trees",
+      "notes": "A red canopy in a low training bowl",
+      "tags": [
+        "potted",
+        "maple",
+        "red",
+        "bonsai",
+        "tree"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-941-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-941-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-941-collection38-cc0-source.zip",
+        "bytes": 31472018,
+        "sha256": "5e234b52c01ebeedc7217013a449284b6e4c9f3b4125e0dbe21e103431fc8311"
+      },
+      "compact": {
+        "file": "japanese-maple.glb",
+        "sha256": "f650bc31007f29326576392a63c35c3a68b4b94628d23e028a3acb1b3ff302f9",
+        "bytes": 12688468,
+        "triangles": 63827,
+        "textures": 11,
+        "sizeMm": {
+          "width": 768.274,
+          "depth": 361.508,
+          "height": 673.165
+        },
+        "minMm": [
+          -384.512,
+          -168.155,
+          0.0
+        ],
+        "maxMm": [
+          383.762,
+          193.353,
+          673.165
+        ],
+        "originalSha256": "dc8cdd2a33005b3959d45fa235d93b2a2461f3ca6ae2192e6743988423568ba3",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "japanese-maple.glb",
+        "sha256": "f1750abca8a37757cbaf40a1bf4320ad469039a791a0a9e353b651fbd658c6b6",
+        "bytes": 19727904,
+        "triangles": 118380,
+        "textures": 11,
+        "sizeMm": {
+          "width": 768.274,
+          "depth": 361.508,
+          "height": 672.568
+        },
+        "minMm": [
+          -384.512,
+          -168.155,
+          0.0
+        ],
+        "maxMm": [
+          383.762,
+          193.353,
+          672.568
+        ],
+        "originalSha256": "f1750abca8a37757cbaf40a1bf4320ad469039a791a0a9e353b651fbd658c6b6",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-942-collection38-cc0",
+      "name": "Lemon tree",
+      "slug": "lemon-tree",
+      "category": "Patio trees",
+      "notes": "Yellow fruit and glossy leaves in terracotta",
+      "tags": [
+        "potted",
+        "citrus",
+        "orchard",
+        "tree"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-942-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-942-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-942-collection38-cc0-source.zip",
+        "bytes": 36898926,
+        "sha256": "24160d59146ba859501497fda93a1d097d10a7c4039dd757ac4cd79c807948a4"
+      },
+      "compact": {
+        "file": "lemon-tree.glb",
+        "sha256": "5469af595d52443b3d40288d86b8b2838e85b7326707c0dcd57a8f565f628cfb",
+        "bytes": 8776040,
+        "triangles": 39901,
+        "textures": 16,
+        "sizeMm": {
+          "width": 993.768,
+          "depth": 702.568,
+          "height": 1150.735
+        },
+        "minMm": [
+          -465.539,
+          -337.236,
+          0.0
+        ],
+        "maxMm": [
+          528.229,
+          365.331,
+          1150.735
+        ],
+        "originalSha256": "5ebb44fd21face38472a6a11663d7de7fc550b8624a2840e419e47a240d7eaa1",
+        "repairedTangents": 1
+      },
+      "detail": {
+        "file": "lemon-tree.glb",
+        "sha256": "1446e002a0764d4b01e73acf3b8cade6836d0218c8898b3bc0f888f671acd0d0",
+        "bytes": 20967496,
+        "triangles": 95018,
+        "textures": 16,
+        "sizeMm": {
+          "width": 993.91,
+          "depth": 702.544,
+          "height": 1151.491
+        },
+        "minMm": [
+          -465.639,
+          -337.213,
+          0.0
+        ],
+        "maxMm": [
+          528.27,
+          365.33,
+          1151.491
+        ],
+        "originalSha256": "1446e002a0764d4b01e73acf3b8cade6836d0218c8898b3bc0f888f671acd0d0",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-945-collection38-cc0",
+      "name": "Fig tree",
+      "slug": "fig-tree",
+      "category": "Patio trees",
+      "notes": "Broad lobed leaves above a clay pot",
+      "tags": [
+        "potted",
+        "fig",
+        "orchard",
+        "tree"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-945-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-945-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-945-collection38-cc0-source.zip",
+        "bytes": 33930633,
+        "sha256": "5d8049e13b79245c283b2144ca3f54682ef01e9561655aeb120d11499abda2aa"
+      },
+      "compact": {
+        "file": "fig-tree.glb",
+        "sha256": "aa4ce04d287d0937d8b643523c14224e556852cbbcbccdcc73884575679e3112",
+        "bytes": 8075716,
+        "triangles": 57106,
+        "textures": 14,
+        "sizeMm": {
+          "width": 1071.321,
+          "depth": 790.078,
+          "height": 1218.451
+        },
+        "minMm": [
+          -471.992,
+          -274.552,
+          0.0
+        ],
+        "maxMm": [
+          599.33,
+          515.526,
+          1218.451
+        ],
+        "originalSha256": "7ef7353fc900f16b31eeaee86edc27a87f90c2ba0c862c16ab54c3cf256707c4",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "fig-tree.glb",
+        "sha256": "98bae609b1360490bc8b41d7700e19e497f3ee6bf8ffd2e6a8e5056202f10bfd",
+        "bytes": 19358580,
+        "triangles": 135982,
+        "textures": 14,
+        "sizeMm": {
+          "width": 1071.321,
+          "depth": 790.078,
+          "height": 1218.451
+        },
+        "minMm": [
+          -471.992,
+          -274.552,
+          0.0
+        ],
+        "maxMm": [
+          599.33,
+          515.526,
+          1218.451
+        ],
+        "originalSha256": "98bae609b1360490bc8b41d7700e19e497f3ee6bf8ffd2e6a8e5056202f10bfd",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-943-collection38-cc0",
+      "name": "Cypress",
+      "slug": "cypress",
+      "category": "Trees and screens",
+      "notes": "A narrow evergreen with a tall tapered crown",
+      "tags": [
+        "tree",
+        "evergreen",
+        "vertical"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-943-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-943-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-943-collection38-cc0-source.zip",
+        "bytes": 10959837,
+        "sha256": "7518923db6bfe261b9f8da2ae48ba78621528d1e2ad3a42ac23ac7525838eb8c"
+      },
+      "compact": {
+        "file": "cypress.glb",
+        "sha256": "6867fd6abe08c5d0c12e6b4d9bf65dfa2141060a7e72fd582202e1903112ee80",
+        "bytes": 6026660,
+        "triangles": 77953,
+        "textures": 3,
+        "sizeMm": {
+          "width": 1065.029,
+          "depth": 1026.965,
+          "height": 4160.791
+        },
+        "minMm": [
+          -523.224,
+          -492.031,
+          -0.065
+        ],
+        "maxMm": [
+          541.805,
+          534.934,
+          4160.725
+        ],
+        "originalSha256": "1ed419a7153f8a0cd7ebf82285238991b0f6443b391719cec667ebd027c4ce24",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "cypress.glb",
+        "sha256": "6e73b34169e08ec6be1dfb091d3fc900efabd58c8df0c2509dc6b1288d28f4ff",
+        "bytes": 10003980,
+        "triangles": 133924,
+        "textures": 3,
+        "sizeMm": {
+          "width": 1065.029,
+          "depth": 1027.556,
+          "height": 4160.725
+        },
+        "minMm": [
+          -523.224,
+          -492.622,
+          0.0
+        ],
+        "maxMm": [
+          541.805,
+          534.934,
+          4160.725
+        ],
+        "originalSha256": "6e73b34169e08ec6be1dfb091d3fc900efabd58c8df0c2509dc6b1288d28f4ff",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-944-collection38-cc0",
+      "name": "Birch",
+      "slug": "birch",
+      "category": "Trees and screens",
+      "notes": "A broad open crown over a white trunk",
+      "tags": [
+        "tree",
+        "canopy",
+        "deciduous"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-944-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-944-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-944-collection38-cc0-source.zip",
+        "bytes": 26496590,
+        "sha256": "abb5970c78d140aca5cdfce9008ca37fea786204db0e0cd5696270749a5ca0f8"
+      },
+      "compact": {
+        "file": "birch.glb",
+        "sha256": "4ad9f59d92402eb33fb2c3a92b4ce86bfc54201646aa051a9f33af313089c215",
+        "bytes": 10665600,
+        "triangles": 67241,
+        "textures": 9,
+        "sizeMm": {
+          "width": 2466.18,
+          "depth": 2044.753,
+          "height": 3646.954
+        },
+        "minMm": [
+          -1176.265,
+          -930.22,
+          -10.437
+        ],
+        "maxMm": [
+          1289.915,
+          1114.533,
+          3636.518
+        ],
+        "originalSha256": "afe2c8c44cbe10ed4047a93ec9728f3ebcb2eed17bb4e73ad7c3098fb7639a4d",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "birch.glb",
+        "sha256": "df68585ffaaaa7e3741244e587147a1a405401df82abcd8449ef63cc6b24dad0",
+        "bytes": 16895420,
+        "triangles": 124910,
+        "textures": 9,
+        "sizeMm": {
+          "width": 2466.18,
+          "depth": 2044.753,
+          "height": 3644.46
+        },
+        "minMm": [
+          -1176.265,
+          -930.22,
+          -11.713
+        ],
+        "maxMm": [
+          1289.915,
+          1114.533,
+          3632.746
+        ],
+        "originalSha256": "df68585ffaaaa7e3741244e587147a1a405401df82abcd8449ef63cc6b24dad0",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-946-collection38-cc0",
+      "name": "Boxwood ball",
+      "slug": "boxwood-ball",
+      "category": "Trees and screens",
+      "notes": "A sphere of clipped foliage in a square planter",
+      "tags": [
+        "potted",
+        "shrub",
+        "topiary"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-946-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-946-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-946-collection38-cc0-source.zip",
+        "bytes": 23319500,
+        "sha256": "f6c1f6ef182e78f236bf3184bfcc95bc7bfe2f505f60fbacfad08836b433528b"
+      },
+      "compact": {
+        "file": "boxwood-ball.glb",
+        "sha256": "76b838ae3f39c8a2e9b8b98572d9e1daccbaf7f53cfaf6092441e481efb35aa2",
+        "bytes": 8232380,
+        "triangles": 53811,
+        "textures": 8,
+        "sizeMm": {
+          "width": 477.078,
+          "depth": 474.826,
+          "height": 855.118
+        },
+        "minMm": [
+          -238.206,
+          -237.732,
+          0.0
+        ],
+        "maxMm": [
+          238.872,
+          237.095,
+          855.118
+        ],
+        "originalSha256": "ab485b8519279a0d8f09d9b836215d70298c8eea030b90877d59e05b964ccaf9",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "boxwood-ball.glb",
+        "sha256": "fff9a695b3f40f25d5c390c8fef381ccb7202678d1e2e8cf42815b417abaafec",
+        "bytes": 15870048,
+        "triangles": 114772,
+        "textures": 8,
+        "sizeMm": {
+          "width": 476.894,
+          "depth": 475.31,
+          "height": 855.268
+        },
+        "minMm": [
+          -238.189,
+          -237.882,
+          0.0
+        ],
+        "maxMm": [
+          238.705,
+          237.429,
+          855.268
+        ],
+        "originalSha256": "fff9a695b3f40f25d5c390c8fef381ccb7202678d1e2e8cf42815b417abaafec",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-947-collection38-cc0",
+      "name": "Clipped hedge",
+      "slug": "clipped-hedge",
+      "category": "Trees and screens",
+      "notes": "A trimmed hedge section for a low boundary",
+      "tags": [
+        "hedge",
+        "shrub",
+        "screen"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-947-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-947-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-947-collection38-cc0-source.zip",
+        "bytes": 15746192,
+        "sha256": "2ab507caaa9c820eb3f7e531aa3b1266fe66ec3e07a6ffc114ac34f6772ab9c9"
+      },
+      "compact": {
+        "file": "clipped-hedge.glb",
+        "sha256": "eedc3442fe6e2a4263e0ad5c7a55a132b5b4bd5a22ddde05d509dde4fe4a601c",
+        "bytes": 8016472,
+        "triangles": 80121,
+        "textures": 4,
+        "sizeMm": {
+          "width": 1473.071,
+          "depth": 466.034,
+          "height": 858.012
+        },
+        "minMm": [
+          -738.097,
+          -234.34,
+          -0.084
+        ],
+        "maxMm": [
+          734.974,
+          231.694,
+          857.928
+        ],
+        "originalSha256": "3543c672eb81435c57282a6f3d0348ec88d2db37aeba884e5c75dc900a975edd",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "clipped-hedge.glb",
+        "sha256": "dbe106af3efe398b54a65244733c9f390aa7baeccbfd95f051527d1ceee60061",
+        "bytes": 13571184,
+        "triangles": 159336,
+        "textures": 4,
+        "sizeMm": {
+          "width": 1473.071,
+          "depth": 466.034,
+          "height": 857.928
+        },
+        "minMm": [
+          -738.097,
+          -234.34,
+          0.0
+        ],
+        "maxMm": [
+          734.974,
+          231.694,
+          857.928
+        ],
+        "originalSha256": "dbe106af3efe398b54a65244733c9f390aa7baeccbfd95f051527d1ceee60061",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-952-collection38-cc0",
+      "name": "Bamboo screen",
+      "slug": "bamboo-screen",
+      "category": "Trees and screens",
+      "notes": "Tall bamboo canes in a rectangular trough",
+      "tags": [
+        "potted",
+        "screen",
+        "bamboo"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-952-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-952-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-952-collection38-cc0-source.zip",
+        "bytes": 21920552,
+        "sha256": "fe1a3fb76d1cf5c82123cda4b33102699f6a3eca52e0fb6a29bf552319f77842"
+      },
+      "compact": {
+        "file": "bamboo-screen.glb",
+        "sha256": "04c72f17eb8c6c8f188ec66da8c65a92119e8bdf8d5e610873cdc783b1cb2688",
+        "bytes": 8170376,
+        "triangles": 94202,
+        "textures": 8,
+        "sizeMm": {
+          "width": 2390.045,
+          "depth": 1281.202,
+          "height": 2203.851
+        },
+        "minMm": [
+          -1213.663,
+          -668.069,
+          0.0
+        ],
+        "maxMm": [
+          1176.382,
+          613.133,
+          2203.851
+        ],
+        "originalSha256": "2916227d48642049d9c2881ed4b76d1af1f8f2a88dcb8ef0c7bcb635eb65232b",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "bamboo-screen.glb",
+        "sha256": "04350e06a073c05cca74489de9d4f8273e95dca1856153c1d4631dd02bc5eb4f",
+        "bytes": 16866976,
+        "triangles": 161516,
+        "textures": 8,
+        "sizeMm": {
+          "width": 2389.558,
+          "depth": 1280.897,
+          "height": 2203.851
+        },
+        "minMm": [
+          -1213.405,
+          -667.983,
+          0.0
+        ],
+        "maxMm": [
+          1176.153,
+          612.914,
+          2203.851
+        ],
+        "originalSha256": "38a45b142349018b756c574b8e3c1e49f15266ec75b2b390ff9afea16652657a",
+        "repairedTangents": 2
+      }
+    },
+    {
+      "id": "universal-home-948-collection38-cc0",
+      "name": "Lavender",
+      "slug": "lavender",
+      "category": "Flowers and climbers",
+      "notes": "Purple flower spikes in a terracotta pot",
+      "tags": [
+        "potted",
+        "purple",
+        "flowers"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-948-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-948-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-948-collection38-cc0-source.zip",
+        "bytes": 22572229,
+        "sha256": "66c97bf38acec9459a9bab1c29b4ae224371065523b715aee47ab24be1bb7cbc"
+      },
+      "compact": {
+        "file": "lavender.glb",
+        "sha256": "a702ce37ab1ca29d8dfb61f5ad57676c6c5a977dd61577ef1b22f7bfb1d22ae5",
+        "bytes": 9639260,
+        "triangles": 81241,
+        "textures": 6,
+        "sizeMm": {
+          "width": 330.324,
+          "depth": 321.357,
+          "height": 440.037
+        },
+        "minMm": [
+          -156.538,
+          -167.913,
+          0.0
+        ],
+        "maxMm": [
+          173.785,
+          153.444,
+          440.037
+        ],
+        "originalSha256": "ba2c4024a155ea5b749cc40c549768f20637d1aa224ac2c4292e095d8232bde7",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "lavender.glb",
+        "sha256": "565375ed5e52b7ddd5f8784181221a36eee69b5870b24283639df0fd07a1c53e",
+        "bytes": 16725324,
+        "triangles": 149569,
+        "textures": 6,
+        "sizeMm": {
+          "width": 330.349,
+          "depth": 321.214,
+          "height": 440.142
+        },
+        "minMm": [
+          -156.564,
+          -167.944,
+          0.0
+        ],
+        "maxMm": [
+          173.785,
+          153.27,
+          440.142
+        ],
+        "originalSha256": "565375ed5e52b7ddd5f8784181221a36eee69b5870b24283639df0fd07a1c53e",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-949-collection38-cc0",
+      "name": "Hydrangea shrub",
+      "slug": "hydrangea-shrub",
+      "category": "Flowers and climbers",
+      "notes": "Clusters of pink flowers over serrated leaves",
+      "tags": [
+        "shrub",
+        "pink",
+        "flowers"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-949-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-949-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-949-collection38-cc0-source.zip",
+        "bytes": 38713717,
+        "sha256": "a6b49742cf6c61c31820eafde4b1468ae93a06d33281ba6cf4273d2659f4225f"
+      },
+      "compact": {
+        "file": "hydrangea-shrub.glb",
+        "sha256": "aa6aa83d948a3c6b403c31c9c54985777376bcddd9102dc0dcb099465e6e4443",
+        "bytes": 14607984,
+        "triangles": 65285,
+        "textures": 16,
+        "sizeMm": {
+          "width": 908.33,
+          "depth": 847.646,
+          "height": 793.241
+        },
+        "minMm": [
+          -445.826,
+          -407.882,
+          -7.118
+        ],
+        "maxMm": [
+          462.504,
+          439.764,
+          786.123
+        ],
+        "originalSha256": "7826e6d78ca90057aeba0ae4a16812d780f9f3bd99dfd4af74b3e1941f7b17da",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "hydrangea-shrub.glb",
+        "sha256": "062a95e7010a57af8e5ccdbf2e13a90c35c8044dd8aa59a1772b262ebff5a7db",
+        "bytes": 23130704,
+        "triangles": 138304,
+        "textures": 16,
+        "sizeMm": {
+          "width": 908.438,
+          "depth": 847.646,
+          "height": 793.241
+        },
+        "minMm": [
+          -445.878,
+          -407.882,
+          -7.118
+        ],
+        "maxMm": [
+          462.56,
+          439.764,
+          786.123
+        ],
+        "originalSha256": "062a95e7010a57af8e5ccdbf2e13a90c35c8044dd8aa59a1772b262ebff5a7db",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-950-collection38-cc0",
+      "name": "Rose bush",
+      "slug": "rose-bush",
+      "category": "Flowers and climbers",
+      "notes": "Open red roses on branching stems",
+      "tags": [
+        "shrub",
+        "red",
+        "flowers"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-950-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-950-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-950-collection38-cc0-source.zip",
+        "bytes": 10140763,
+        "sha256": "7b5eafdb2ad689f36e986ee298760cfb440d5196d2ba5b06aaca3783390a87ff"
+      },
+      "compact": {
+        "file": "rose-bush.glb",
+        "sha256": "29c4082cb17ea66dbc5ae8e473177520832062a046e02b07b01e4ce82c2e8cc3",
+        "bytes": 3652508,
+        "triangles": 69751,
+        "textures": 7,
+        "sizeMm": {
+          "width": 706.066,
+          "depth": 520.236,
+          "height": 687.581
+        },
+        "minMm": [
+          -320.716,
+          -242.521,
+          0.0
+        ],
+        "maxMm": [
+          385.351,
+          277.715,
+          687.581
+        ],
+        "originalSha256": "e46fa658a16d18c797cd1c9df770c53f83003017be1fa2d402047a8a2ae150cb",
+        "repairedTangents": 69
+      },
+      "detail": {
+        "file": "rose-bush.glb",
+        "sha256": "797cb5ca4d2ae3beefb4508064471f80fb1654f323d0aa7423e439b53652c915",
+        "bytes": 8610876,
+        "triangles": 153826,
+        "textures": 7,
+        "sizeMm": {
+          "width": 706.182,
+          "depth": 520.274,
+          "height": 687.313
+        },
+        "minMm": [
+          -320.716,
+          -242.521,
+          0.0
+        ],
+        "maxMm": [
+          385.467,
+          277.754,
+          687.313
+        ],
+        "originalSha256": "797cb5ca4d2ae3beefb4508064471f80fb1654f323d0aa7423e439b53652c915",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-953-collection38-cc0",
+      "name": "Climbing ivy",
+      "slug": "climbing-ivy",
+      "category": "Flowers and climbers",
+      "notes": "A leafy vine on an open timber trellis",
+      "tags": [
+        "vine",
+        "screen",
+        "trellis"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-953-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-953-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-953-collection38-cc0-source.zip",
+        "bytes": 19465301,
+        "sha256": "a17b7938e808a96f62c36517c53c7df3a55b06173a292f96667b7cf709e946b7"
+      },
+      "compact": {
+        "file": "climbing-ivy.glb",
+        "sha256": "3482404df53b571ff3c81816e07a34f181e1e4d372d07b12253840f806040d0c",
+        "bytes": 4639168,
+        "triangles": 33799,
+        "textures": 7,
+        "sizeMm": {
+          "width": 1457.109,
+          "depth": 483.727,
+          "height": 1898.252
+        },
+        "minMm": [
+          -722.307,
+          -259.147,
+          -0.029
+        ],
+        "maxMm": [
+          734.803,
+          224.58,
+          1898.223
+        ],
+        "originalSha256": "b892c18089b5f3d2cffc17c3ddf79587352c0d6d4f132f55f34407000768cd13",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "climbing-ivy.glb",
+        "sha256": "bc7ae67d0a43b7c8161aee82df4046a6ab53657b0170344a5e346dede3532b48",
+        "bytes": 15907956,
+        "triangles": 66548,
+        "textures": 7,
+        "sizeMm": {
+          "width": 1457.109,
+          "depth": 483.727,
+          "height": 1898.223
+        },
+        "minMm": [
+          -722.307,
+          -259.147,
+          0.0
+        ],
+        "maxMm": [
+          734.803,
+          224.58,
+          1898.223
+        ],
+        "originalSha256": "644ce216b4f9d174b3844bb5427416a515ff036f0a2d06dfa79f5b90b33bc3de",
+        "repairedTangents": 40
+      }
+    },
+    {
+      "id": "universal-home-954-collection38-cc0",
+      "name": "Wisteria",
+      "slug": "wisteria",
+      "category": "Flowers and climbers",
+      "notes": "Hanging purple blooms on a trained vine",
+      "tags": [
+        "vine",
+        "purple",
+        "flowers"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-954-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-954-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-954-collection38-cc0-source.zip",
+        "bytes": 37773064,
+        "sha256": "0faa42e1b99a7b67d337541ad7e67d927b3a6a9ce399f9a33378b41118f113db"
+      },
+      "compact": {
+        "file": "wisteria.glb",
+        "sha256": "1005ca30d8fda1d9ee4809f62072302910153031d3847810216b9d069a9703ee",
+        "bytes": 10956892,
+        "triangles": 75764,
+        "textures": 16,
+        "sizeMm": {
+          "width": 2050.974,
+          "depth": 762.179,
+          "height": 2128.954
+        },
+        "minMm": [
+          -958.788,
+          -308.915,
+          -0.486
+        ],
+        "maxMm": [
+          1092.186,
+          453.263,
+          2128.468
+        ],
+        "originalSha256": "948bc08919ca4a6a7badaff948bd0379743b9f15f431b61827519fb71e338ef6",
+        "repairedTangents": 8
+      },
+      "detail": {
+        "file": "wisteria.glb",
+        "sha256": "14979a3eeaec095b48970b8a1768dbf2ff8c78df75c03c322bad52727149a982",
+        "bytes": 23378080,
+        "triangles": 138016,
+        "textures": 16,
+        "sizeMm": {
+          "width": 2050.926,
+          "depth": 762.026,
+          "height": 2128.468
+        },
+        "minMm": [
+          -958.754,
+          -308.83,
+          0.0
+        ],
+        "maxMm": [
+          1092.172,
+          453.196,
+          2128.468
+        ],
+        "originalSha256": "4fb58f93a79d3903f4b2ffb33b756df64a518e6eb2d4db71212ab3c8eba8073f",
+        "repairedTangents": 8
+      }
+    },
+    {
+      "id": "universal-home-960-collection38-cc0",
+      "name": "Flowering jasmine",
+      "slug": "flowering-jasmine",
+      "category": "Flowers and climbers",
+      "notes": "A loop of white flowers over a clay pot",
+      "tags": [
+        "potted",
+        "vine",
+        "white",
+        "flowers"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-960-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-960-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-960-collection38-cc0-source.zip",
+        "bytes": 14984651,
+        "sha256": "e683aba81df645a0d86b02dd9f6f935c4b52cdc76a9754ce5355100b7766a086"
+      },
+      "compact": {
+        "file": "flowering-jasmine.glb",
+        "sha256": "fef6a9d2156e25250b66760baf992436d812136fd2d658b96f254a8ea42e9969",
+        "bytes": 4659568,
+        "triangles": 39386,
+        "textures": 6,
+        "sizeMm": {
+          "width": 375.726,
+          "depth": 172.364,
+          "height": 564.283
+        },
+        "minMm": [
+          -173.094,
+          -86.182,
+          0.0
+        ],
+        "maxMm": [
+          202.631,
+          86.182,
+          564.283
+        ],
+        "originalSha256": "2f13a7af1d614573e408ecf5e57d4992473d85f9ca2c3d1ad95b60f578fb9443",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "flowering-jasmine.glb",
+        "sha256": "66316f54c78806910a4adcb4f8568a39b10ab8ff31a745e021c4ded0f18173c3",
+        "bytes": 9389644,
+        "triangles": 73846,
+        "textures": 6,
+        "sizeMm": {
+          "width": 375.726,
+          "depth": 172.48,
+          "height": 564.291
+        },
+        "minMm": [
+          -173.095,
+          -86.24,
+          0.0
+        ],
+        "maxMm": [
+          202.631,
+          86.24,
+          564.291
+        ],
+        "originalSha256": "66316f54c78806910a4adcb4f8568a39b10ab8ff31a745e021c4ded0f18173c3",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-951-collection38-cc0",
+      "name": "Fountain grass",
+      "slug": "fountain-grass",
+      "category": "Foliage and grasses",
+      "notes": "Fine arching blades and tan seed heads",
+      "tags": [
+        "grass",
+        "border",
+        "bronze"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-951-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-951-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-951-collection38-cc0-source.zip",
+        "bytes": 11079712,
+        "sha256": "c731fcd109357cd400cd6c5b33251be7b32a24b346d1594dc935f231be7915cf"
+      },
+      "compact": {
+        "file": "fountain-grass.glb",
+        "sha256": "56b625dd962e7d6f8a2108dd77b23db1499321dfc7db89d79aee8d15721fc8ad",
+        "bytes": 8358252,
+        "triangles": 77819,
+        "textures": 1,
+        "sizeMm": {
+          "width": 1398.757,
+          "depth": 1434.211,
+          "height": 945.01
+        },
+        "minMm": [
+          -695.313,
+          -707.987,
+          -2.35
+        ],
+        "maxMm": [
+          703.444,
+          726.224,
+          942.659
+        ],
+        "originalSha256": "3bc2784d1a4c56cb79e667fcb7a9be0e305e1315afa7abce2051b85fe252d659",
+        "repairedTangents": 2
+      },
+      "detail": {
+        "file": "fountain-grass.glb",
+        "sha256": "85c99cb6a66c8bb77c5bc23941d58ea41e053d7168196a1c0b445c93a2d09640",
+        "bytes": 12478444,
+        "triangles": 134716,
+        "textures": 1,
+        "sizeMm": {
+          "width": 1398.789,
+          "depth": 1434.296,
+          "height": 946.106
+        },
+        "minMm": [
+          -695.263,
+          -708.011,
+          -2.181
+        ],
+        "maxMm": [
+          703.526,
+          726.285,
+          943.925
+        ],
+        "originalSha256": "85c99cb6a66c8bb77c5bc23941d58ea41e053d7168196a1c0b445c93a2d09640",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-955-collection38-cc0",
+      "name": "Agave",
+      "slug": "agave",
+      "category": "Foliage and grasses",
+      "notes": "A radial rosette of pointed blue-green leaves",
+      "tags": [
+        "rosette",
+        "succulent",
+        "border"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-955-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-955-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-955-collection38-cc0-source.zip",
+        "bytes": 7883490,
+        "sha256": "0aba280c3940608f2f90eecc284fd5a0b6c55b0b1eb4b8b1f6cd6957ef80e734"
+      },
+      "compact": {
+        "file": "agave.glb",
+        "sha256": "86bc8d7eae005124b789d25c16b3800d77f76608ec94ed1070ed48073fbea742",
+        "bytes": 2038516,
+        "triangles": 35118,
+        "textures": 1,
+        "sizeMm": {
+          "width": 957.984,
+          "depth": 928.837,
+          "height": 620.097
+        },
+        "minMm": [
+          -476.788,
+          -476.877,
+          -0.039
+        ],
+        "maxMm": [
+          481.195,
+          451.96,
+          620.058
+        ],
+        "originalSha256": "83f7cab822837e1ccaf2e0d6cf11f789ada8c52a7c3f75fb5ae522df50e579f1",
+        "repairedTangents": 1
+      },
+      "detail": {
+        "file": "agave.glb",
+        "sha256": "6fbba9909bcb880b6e5645302595b5abe7e056141b83c08febdcd04f3867ea92",
+        "bytes": 6833064,
+        "triangles": 83616,
+        "textures": 1,
+        "sizeMm": {
+          "width": 957.982,
+          "depth": 928.835,
+          "height": 620.057
+        },
+        "minMm": [
+          -476.788,
+          -476.877,
+          0.0
+        ],
+        "maxMm": [
+          481.194,
+          451.959,
+          620.057
+        ],
+        "originalSha256": "6fbba9909bcb880b6e5645302595b5abe7e056141b83c08febdcd04f3867ea92",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-956-collection38-cc0",
+      "name": "Hosta",
+      "slug": "hosta",
+      "category": "Foliage and grasses",
+      "notes": "A low mound of green leaves with pale margins",
+      "tags": [
+        "variegated",
+        "leaves",
+        "border"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-956-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-956-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-956-collection38-cc0-source.zip",
+        "bytes": 9428643,
+        "sha256": "1408d10cdd969a5091ff7b4822f1d3780777f05483f928a3fb95c520627db99d"
+      },
+      "compact": {
+        "file": "hosta.glb",
+        "sha256": "9a38edfd12b707795e3e0357a2c92996d95fdab67900b79691f52f630a5e3cf3",
+        "bytes": 2553332,
+        "triangles": 69726,
+        "textures": 1,
+        "sizeMm": {
+          "width": 597.192,
+          "depth": 597.473,
+          "height": 394.842
+        },
+        "minMm": [
+          -298.365,
+          -299.885,
+          -0.033
+        ],
+        "maxMm": [
+          298.827,
+          297.587,
+          394.809
+        ],
+        "originalSha256": "4839b23b548e8b61156e0ec86552e112ebfb2cd65279e213ccf136eb5b2c3be1",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "hosta.glb",
+        "sha256": "165d7f834bdcfa97c743e6788b47eda65a06557aff1baeb5ae22a52ce2c99333",
+        "bytes": 8339020,
+        "triangles": 166032,
+        "textures": 1,
+        "sizeMm": {
+          "width": 597.145,
+          "depth": 597.468,
+          "height": 394.762
+        },
+        "minMm": [
+          -298.341,
+          -299.885,
+          0.0
+        ],
+        "maxMm": [
+          298.804,
+          297.582,
+          394.762
+        ],
+        "originalSha256": "165d7f834bdcfa97c743e6788b47eda65a06557aff1baeb5ae22a52ce2c99333",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-957-collection38-cc0",
+      "name": "Bird nest fern",
+      "slug": "bird-nest-fern",
+      "category": "Foliage and grasses",
+      "notes": "Long curved fronds in a round pale pot",
+      "tags": [
+        "potted",
+        "fern",
+        "tropical"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-957-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-957-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-957-collection38-cc0-source.zip",
+        "bytes": 8272361,
+        "sha256": "c238fec373c4744cb7b83fb40638c51a3cce720e007eada72a2878adcb1c22ae"
+      },
+      "compact": {
+        "file": "bird-nest-fern.glb",
+        "sha256": "9c4265ee13dfbd62f60bc00afccffbc0e1b32d1d194af87396a8435b119a907b",
+        "bytes": 2775800,
+        "triangles": 54635,
+        "textures": 2,
+        "sizeMm": {
+          "width": 550.487,
+          "depth": 402.76,
+          "height": 461.477
+        },
+        "minMm": [
+          -277.774,
+          -199.791,
+          -0.0
+        ],
+        "maxMm": [
+          272.713,
+          202.969,
+          461.477
+        ],
+        "originalSha256": "d643d98611e70de6c1fb87d62cdd56b12ec2210745ddc03229725c06955b496f",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "bird-nest-fern.glb",
+        "sha256": "162632b9264c1a2ca0b94b345424fdc675e78640f6d1b61a0548df21c293eaac",
+        "bytes": 6941488,
+        "triangles": 130088,
+        "textures": 2,
+        "sizeMm": {
+          "width": 550.521,
+          "depth": 402.773,
+          "height": 461.477
+        },
+        "minMm": [
+          -277.791,
+          -199.791,
+          0.0
+        ],
+        "maxMm": [
+          272.73,
+          202.982,
+          461.477
+        ],
+        "originalSha256": "162632b9264c1a2ca0b94b345424fdc675e78640f6d1b61a0548df21c293eaac",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-958-collection38-cc0",
+      "name": "Yucca",
+      "slug": "yucca",
+      "category": "Foliage and grasses",
+      "notes": "Two crowns of pointed leaves in a dark planter",
+      "tags": [
+        "potted",
+        "yucca",
+        "vertical"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-958-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-958-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-958-collection38-cc0-source.zip",
+        "bytes": 40940424,
+        "sha256": "737477ae2d30c4e5d824cfd008ecb01952772662b90cfb3801cb4f8cfe563d79"
+      },
+      "compact": {
+        "file": "yucca.glb",
+        "sha256": "d7b70b6456ee899eba16247ff83b1912e92e88ccbaa5516fe11d86a1d758bbc3",
+        "bytes": 10580920,
+        "triangles": 50946,
+        "textures": 10,
+        "sizeMm": {
+          "width": 710.47,
+          "depth": 691.082,
+          "height": 1463.305
+        },
+        "minMm": [
+          -394.862,
+          -359.112,
+          0.0
+        ],
+        "maxMm": [
+          315.608,
+          331.971,
+          1463.305
+        ],
+        "originalSha256": "a01a19cd3bcd446296acd16540a633b6aacb1c711064a2bc8b59de8d8eb5a8bd",
+        "repairedTangents": 5
+      },
+      "detail": {
+        "file": "yucca.glb",
+        "sha256": "8ef96d34049d57b805af4178841ed368a81da6627fe581baaf9434fa7bf76eba",
+        "bytes": 24316704,
+        "triangles": 121322,
+        "textures": 10,
+        "sizeMm": {
+          "width": 710.437,
+          "depth": 690.986,
+          "height": 1463.249
+        },
+        "minMm": [
+          -394.837,
+          -359.052,
+          0.0
+        ],
+        "maxMm": [
+          315.6,
+          331.934,
+          1463.249
+        ],
+        "originalSha256": "8ef96d34049d57b805af4178841ed368a81da6627fe581baaf9434fa7bf76eba",
+        "repairedTangents": 0
+      }
+    },
+    {
+      "id": "universal-home-959-collection38-cc0",
+      "name": "Banana plant",
+      "slug": "banana-plant",
+      "category": "Foliage and grasses",
+      "notes": "Wide split leaves above a buff planter",
+      "tags": [
+        "potted",
+        "banana",
+        "tropical"
+      ],
+      "license": "CC0-1.0",
+      "page": "https://horrd.com/asset/universal-home-959-collection38-cc0",
+      "preview": "https://horrd.com/models/images/universal-home-959-collection38-cc0.webp",
+      "source": {
+        "url": "https://horrd.com/assets/files/universal-home-959-collection38-cc0-source.zip",
+        "bytes": 11562593,
+        "sha256": "594fc3549a7c40940b29d78c97b7e645830e1657df095e14f5b2d3a89cc61684"
+      },
+      "compact": {
+        "file": "banana-plant.glb",
+        "sha256": "cc303499586015cfc8462ae5ac9addfac516e1132d262992c781203048e5c4a7",
+        "bytes": 2802000,
+        "triangles": 35914,
+        "textures": 6,
+        "sizeMm": {
+          "width": 975.936,
+          "depth": 727.449,
+          "height": 1119.0
+        },
+        "minMm": [
+          -531.742,
+          -411.176,
+          0.0
+        ],
+        "maxMm": [
+          444.194,
+          316.274,
+          1119.0
+        ],
+        "originalSha256": "13efea5880d68f37752c904c7596fac65c8c214b93e1e0d5155a60ff359e6aef",
+        "repairedTangents": 0
+      },
+      "detail": {
+        "file": "banana-plant.glb",
+        "sha256": "4363045998a4ca7cb46956c28aa2fc2b94e94e836cfa99adda6b76e08efaee2b",
+        "bytes": 8183480,
+        "triangles": 85606,
+        "textures": 6,
+        "sizeMm": {
+          "width": 975.936,
+          "depth": 727.449,
+          "height": 1119.0
+        },
+        "minMm": [
+          -531.742,
+          -411.176,
+          0.0
+        ],
+        "maxMm": [
+          444.194,
+          316.274,
+          1119.0
+        ],
+        "originalSha256": "4363045998a4ca7cb46956c28aa2fc2b94e94e836cfa99adda6b76e08efaee2b",
+        "repairedTangents": 0
+      }
+    }
+  ]
+}
