@@ -12,6 +12,25 @@ Choose a potted maple for a balcony, line a path with lavender or use the bamboo
 - **Compact** includes the same 20 plants as self-contained GLBs. Each file is also available under [models](models/).
 - **Detail** uses higher resolution meshes for close views. The two GLB editions have slightly different bounding boxes. Check the relevant measurements in [garden.json](garden.json).
 
+## Four free GLB plants under 3 MB each
+
+For a web scene, start with the compact files in the first column. The Horrd pages in the last column offer more detailed meshes and editable Blender sources. Sizes use decimal MB.
+
+| Compact GLB | File size | Height | Triangles | Detail GLB and Blender source |
+|---|---:|---:|---:|---|
+| [Agave](models/agave.glb) | 2.04 MB | 62.0 cm | 35,118 | [Agave · 6.83 MB GLB](https://horrd.com/asset/universal-home-955-collection38-cc0) |
+| [Hosta](models/hosta.glb) | 2.55 MB | 39.5 cm | 69,726 | [Hosta · 8.34 MB GLB](https://horrd.com/asset/universal-home-956-collection38-cc0) |
+| [Bird nest fern](models/bird-nest-fern.glb) | 2.78 MB | 46.1 cm | 54,635 | [Bird nest fern · 6.94 MB GLB](https://horrd.com/asset/universal-home-957-collection38-cc0) |
+| [Banana plant](models/banana-plant.glb) | 2.80 MB | 111.9 cm | 35,914 | [Banana plant · 8.18 MB GLB](https://horrd.com/asset/universal-home-959-collection38-cc0) |
+
+For a 5 MB plant budget, pair the agave with the banana plant. Together the two compact GLBs use 4.84 MB and 71,032 triangles. Swapping the banana plant for the shorter hosta saves about 0.25 MB but adds 33,812 triangles. File size alone can be misleading when choosing plants for real-time rendering.
+
+To find these files again with a different byte limit, run this from the repository root.
+
+```sh
+jq -r --argjson limit 3000000 '.models | sort_by(.compact.bytes)[] | select(.compact.bytes < $limit) | [.slug,.compact.bytes,.compact.triangles] | @tsv' garden.json
+```
+
 ## Arrange plants from the command line
 
 Run from a checkout of this repository with Blender on your PATH. Choose a new output filename.
