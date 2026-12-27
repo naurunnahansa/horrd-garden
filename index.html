@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three.js InstancedMesh with multi-mesh GLB plants · Horrd Garden</title>
+<meta name="description" content="Compare clones and InstancedMesh in Three.js with four CC0 plant models. Run the WebGL example and inspect actual draw calls and triangles for six copies.">
+<link rel="canonical" href="https://naurunnahansa.github.io/horrd-garden/">
+<meta property="og:title" content="Three.js plant instancing · Four GLBs, six copies each">
+<meta property="og:image" content="https://naurunnahansa.github.io/horrd-garden/previews/japanese-maple.webp">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{max-width:1060px;margin:auto;padding:30px 5% 48px;font:17px/1.55 system-ui;color:#203b30;background:#f8f9f3}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px}header{border-bottom:1px solid #c0cbbf;padding-bottom:18px}header b{letter-spacing:.12em}a{color:#1e5e42;text-underline-offset:4px}h1{font:normal clamp(38px,5.3vw,65px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:40px 0 14px;max-width:820px}p{max-width:72ch}section{display:grid;gap:14px;grid-template-columns:repeat(4,1fr);margin:28px 0}article{background:white;border:1px solid #d6ddd3;padding:13px;border-radius:14px;display:flex;flex-direction:column}img{width:100%;object-fit:contain;border-radius:8px;background:#edf1e9}h2{font-size:21px;line-height:1.2;margin:15px 0 0}article h2{font-size:17px}article p{font-size:14px;margin:auto 0 0;padding:10px 0 15px;font-variant-numeric:tabular-nums}strong{display:block;font-size:24px;line-height:1.15}.try{display:block;padding:10px 2px;background:#1c4f38;border-radius:7px;text-align:center;font-size:14px;color:white;text-decoration:none;font-weight:600}.try:hover,.try[aria-current]{background:#916338}iframe{width:100%;height:840px;max-height:95vh;border:1px solid #b6c3b9;border-radius:14px}aside{padding:10px 0 18px}footer{border-top:1px solid #c0cbbf;padding-top:20px}small{display:block;margin:16px 0;color:#516158}code{font-size:.9em}@media(max-width:850px){section{grid-template-columns:repeat(2,1fr)}article{padding:10px}img{height:132px}section{gap:10px}}@media(max-width:380px){.try{font-size:12px}article h2{font-size:15px}}
+</style>
+</head>
+<body>
+<header><b>HORRD / GARDEN</b><a href="https://github.com/naurunnahansa/horrd-garden/blob/main/example/instancing.md">Source and setup ↗</a></header>
+<main>
+<h1>How many draw calls does a row of trees need?</h1>
+<p>Six cypress trees take 12 draw calls as clones and just 2 with Three.js instancing. Both frames submit 467,718 triangles. Pick a plant to run the comparison in your browser.</p>
+<section aria-label="Six copies per plant, clones to instances"><article><img width="160" height="160" src="previews/cypress.webp" alt=""><h2><a href="https://horrd.com/asset/universal-home-943-collection38-cc0">Cypress</a></h2>
+ <p><strong>12 → 2</strong> draw calls<br>467,718 triangles</p>
+ <a class="try" href="example/instancing.html?plant=cypress" aria-label="Compare Cypress">Try it · 6.0 MB</a></article><article><img width="160" height="160" src="previews/clipped-hedge.webp" alt=""><h2><a href="https://horrd.com/asset/universal-home-947-collection38-cc0">Clipped hedge</a></h2>
+ <p><strong>12 → 2</strong> draw calls<br>480,726 triangles</p>
+ <a class="try" href="example/instancing.html?plant=clipped-hedge" aria-label="Compare Clipped hedge">Try it · 8.0 MB</a></article><article><img width="160" height="160" src="previews/climbing-ivy.webp" alt=""><h2><a href="https://horrd.com/asset/universal-home-953-collection38-cc0">Climbing ivy</a></h2>
+ <p><strong>414 → 69</strong> draw calls<br>202,794 triangles</p>
+ <a class="try" href="example/instancing.html?plant=climbing-ivy" aria-label="Compare Climbing ivy">Try it · 4.6 MB</a></article><article><img width="160" height="160" src="previews/japanese-maple.webp" alt=""><h2><a href="https://horrd.com/asset/universal-home-941-collection38-cc0">Japanese maple</a></h2>
+ <p><strong>72 → 12</strong> draw calls<br>382,962 triangles</p>
+ <a class="try" href="example/instancing.html?plant=japanese-maple" aria-label="Compare Japanese maple">Try it · 12.7 MB</a></article></section>
+<iframe hidden title="Three.js plant comparison" name="demo" id="demo"></iframe>
+<aside>
+<h2>Why does ivy take 69 calls?</h2>
+<p>The ivy file has 69 mesh parts. The example builds one <code>InstancedMesh</code> for each part and reuses its geometry and material across all six plants. Each placement is multiplied by the part’s world matrix to keep the leaves and stems aligned.</p>
+<p>For a long hedge, split the row into sections so the camera can skip entire groups. If your limit is triangles, use fewer plants or a simpler mesh. You can also <a href="https://horrd.com/guides/game-asset-budget/">estimate a scene’s triangle and download budget</a>.</p>
+<small>Measured in Three.js r187 with all six copies in view, no shadows and no postprocessing. These counts describe one frame. They do not predict frame rate. The interactive comparison requires WebGL 2.</small>
+</aside>
+</main>
+<footer><a href="https://horrd.com/models/garden/">Garden model directory</a><a href="https://github.com/naurunnahansa/horrd-garden#credits-and-reuse">CC0 plants and credits</a><a href="license.txt">Example license</a><a href="three-license.txt">Three.js license</a></footer>
+<script>
+const demo=document.querySelector('#demo')
+for(const link of document.querySelectorAll('.try')){
+ link.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+  e.preventDefault()
+  document.querySelector('.try[aria-current]')?.removeAttribute('aria-current')
+  link.setAttribute('aria-current','true')
+  demo.hidden=false
+  demo.src=link.href
+  demo.focus()
+  demo.scrollIntoView({block:'start'})
+ })
+}
+</script>
+</body>
+</html>
