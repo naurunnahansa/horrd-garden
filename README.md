@@ -20,7 +20,15 @@ Six compact cypress trees take **12 draw calls as clones and 2 with InstancedMes
 
 ## Find free 3D plants with Game Assets MCP
 
-[Rare Works Game Assets v0.74.0](https://github.com/Rare-Works/game-assets/releases/tag/v0.74.0) includes the 20 compact Garden models. For a scene with a 40,000 triangle limit per plant, ask your agent to call `asset_search` with these arguments.
+[Rare Works Game Assets 0.88.0](https://pypi.org/project/game-assets/0.88.0/) lists these 20 compact GLBs as AI-made and CC0. Use `asset_search` with `source` set to `github` and `kind` set to `model`. For a specific plant, search by name. All 20 names, including `bird nest fern` and `climbing ivy`, returned the corresponding plant on the first page in this version.
+
+| Search phrase | Garden models on the first page | When to use it |
+|---|---:|---|
+| `garden` | 0 | Browse the wider catalog of garden props |
+| `garden plants` | 19 | Compare plants across collections |
+| `horrd` | 20 | Find the complete compact set |
+
+For a scene with a **40,000 triangle limit per plant**, pass these arguments to `asset_search`. Five plants fit.
 
 ```json
 {"query":"horrd","kind":"model","source":"github","max_triangles":40000}
@@ -39,7 +47,7 @@ For a planting bed below a one-metre windowsill, agave and flowering jasmine bot
 To check the full pack from a terminal with [uv](https://docs.astral.sh/uv/), run the following command. The JSON includes each model’s triangle count, dimensions and source page.
 
 ```sh
-uvx game-assets@0.74.0 search horrd --source github --kind model --json
+uvx game-assets@0.88.0 search horrd --source github --kind model --json
 ```
 
 ## Four free GLB plants under 3 MB each
