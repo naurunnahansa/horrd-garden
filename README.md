@@ -12,6 +12,30 @@ Choose a potted maple for a balcony, line a path with lavender or use the bamboo
 - **Compact** includes the same 20 plants as self-contained GLBs. Each file is also available under [models](models/).
 - **Detail** uses higher resolution meshes for close views. The two GLB editions have slightly different bounding boxes. Check the relevant measurements in [garden.json](garden.json).
 
+## Which free CC0 broadleaf tree fits a patio scene?
+
+Suppose you have 1,100 mm of width, 800 mm of depth and 1,250 mm of height, with a budget of 60,000 triangles per tree. **The lemon and fig fit.** The Japanese maple is smaller than both, yet its mesh exceeds the budget by 3,827 triangles. The birch needs room for a much wider crown.
+
+| Tree and editable source | Compact width × depth × height (mm) | Compact triangles | Compact GLB |
+| --- | ---: | ---: | ---: |
+| [Japanese maple](https://horrd.com/asset/universal-home-941-collection38-cc0) | 768.3 × 361.5 × 673.2 | 63,827 | [12.69 MB](models/japanese-maple.glb) |
+| [Lemon tree](https://horrd.com/asset/universal-home-942-collection38-cc0) | 993.8 × 702.6 × 1,150.7 | 39,901 | [8.78 MB](models/lemon-tree.glb) |
+| [Fig tree](https://horrd.com/asset/universal-home-945-collection38-cc0) | 1,071.3 × 790.1 × 1,218.5 | 57,106 | [8.08 MB](models/fig-tree.glb) |
+| [Birch](https://horrd.com/asset/universal-home-944-collection38-cc0) | 2,466.2 × 2,044.8 × 3,647.0 | 67,241 | [10.67 MB](models/birch.glb) |
+
+Dimensions include foliage and any pot. The table rounds to 0.1 mm. Use the unrounded values in [garden.json](garden.json) near a limit. Follow the tree name for Horrd’s detailed GLB and editable Blender source, or the file size for the compact mesh measured here.
+
+Run this from the repository root with jq. Change the four limits to match your scene.
+
+```sh
+jq -r '.models[]
+  | select(.slug == "japanese-maple" or .slug == "lemon-tree"
+        or .slug == "fig-tree" or .slug == "birch")
+  | select(.compact.sizeMm.width <= 1100 and .compact.sizeMm.depth <= 800
+        and .compact.sizeMm.height <= 1250 and .compact.triangles <= 60000)
+  | [.name, .compact.file, .page] | @tsv' garden.json
+```
+
 ## How to instance GLB plants in Three.js
 
 Six compact cypress trees take **12 draw calls as clones and 2 with InstancedMesh**. Both methods submit 467,718 triangles. Six climbing ivy plants submit less than half that geometry, yet still need 69 calls with instancing because each plant has 69 mesh parts.
