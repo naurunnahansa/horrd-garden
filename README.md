@@ -69,6 +69,24 @@ To find these files again with a different byte limit, run this from the reposit
 jq -r --argjson limit 3000000 '.models | sort_by(.compact.bytes)[] | select(.compact.bytes < $limit) | [.slug,.compact.bytes,.compact.triangles] | @tsv' garden.json
 ```
 
+## Find a plant for a 60 cm cube in Game Assets MCP
+
+For a shelf with 60 cm of space on each axis, try this `asset_search` call across all sources. In version 0.88.0, the first 24 results included three compact Horrd plants.
+
+```json
+{"query":"garden plants","kind":"model","max_size_m":0.6,"max_triangles":70000}
+```
+
+| Compact GLB | Width × depth × height in mm | Triangles |
+|---|---:|---:|
+| [Flowering jasmine](models/flowering-jasmine.glb) | 375.7 × 172.4 × 564.3 | 39,386 |
+| [Bird nest fern](models/bird-nest-fern.glb) | 550.5 × 402.8 × 461.5 | 54,635 |
+| [Hosta](models/hosta.glb) | 597.2 × 597.5 × 394.8 | 69,726 |
+
+The size limit applies to the longest side. The hosta leaves just 2.5 mm of depth to spare. Pick the fern for more clearance, or lower `max_triangles` to 40000 to keep only the jasmine from this set. Use `"query":"garden plants by:horrd"` to restrict results to this collection in 0.88.0.
+
+For editable projects, open the [Horrd garden directory](https://horrd.com/models/garden/) and choose **Source ZIP** on a plant page. Check the bounds again after editing or switching editions.
+
 ## Which 3D plants fit a narrow balcony?
 
 Reserve a planting strip 1,800 mm wide and 600 mm deep. Leave 100 mm between plants, including the leaves. With a 200,000 triangle budget, 11 combinations of three different compact models fit at their original scale.
